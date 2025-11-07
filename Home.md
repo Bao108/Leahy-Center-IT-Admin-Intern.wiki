@@ -1,1 +1,1 @@
-# **Ethan's Tech Journal wiki**
+# **Ethan's IT Admin wiki**
