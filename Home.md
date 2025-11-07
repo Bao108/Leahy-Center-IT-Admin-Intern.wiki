@@ -1,1 +1,1 @@
- Leahy-Center-IT-Admin-Intern Journal wiki!
+ Ethan's Journal wiki!
