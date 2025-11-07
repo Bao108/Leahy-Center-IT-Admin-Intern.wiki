@@ -1,7 +1,8 @@
 # Active Directory Joining on Rocky Linux
 
 Changing Domain on Rocky Linux:
-- Login in as ROOT or Sudo
+- Open Terminal
+- Login in as ROOT or use Sudo
 - nano /etc/resolv.conf
 - Search [Your Domain.local]
 - nameserver [WinSRV IP] 
