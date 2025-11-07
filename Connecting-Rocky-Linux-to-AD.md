@@ -3,5 +3,5 @@ Changing Domain on Rocky Linux:
 - nano /etc/resolv.conf
 - Search [Your Domain.local]
 - nameserver [WinSRV IP] 
-- realm discover [Your Domain.local]
+- realm discover [Your Domain name]
 - sudo realm join -U [AD admin user] realm discover [Your Domain.local]
