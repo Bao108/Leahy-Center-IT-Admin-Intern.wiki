@@ -13,4 +13,4 @@ Click on **DefaultUserName** input the user you want to autologon
 
 _**Note** the **DefaultDomain** key string should be in registry if not then add it and the value of the string will be your **Domain Name**_
 
-**Restart** Computer to apply changes made in Registry editor 
+**Restart** Computer to apply changes made in Registry Editor 
