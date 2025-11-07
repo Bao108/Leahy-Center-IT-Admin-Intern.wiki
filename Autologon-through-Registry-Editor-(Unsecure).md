@@ -9,7 +9,7 @@ Click new on the empty space and add a String Value labeled: **DefaultPassword**
 
 Click on **AutoAdminLogon** to change the value to 1
 
-Click on **DefaultUserName** input the user you want to autologon
+Create **DefaultUserName** input the user you want to autologon
 
 _**Note** the **DefaultDomain** key string should be in registry if not then add it and the value of the string will be your **Domain Name**_
 
