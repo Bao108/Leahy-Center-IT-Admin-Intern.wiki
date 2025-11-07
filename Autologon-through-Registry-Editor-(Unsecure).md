@@ -7,7 +7,7 @@ Click new on the empty space and add a String Value labeled: **DefaultPassword**
 
 * The value of this string will be your password (viewed in plaintext)
 
-Click on **AutoAdminLogon** to change the value to 1
+Click **AutoAdminLogon** to change the value to 1 (In Registry Editor it's like Binary 0 means off and 1 means on)
 
 Create **DefaultUserName** input the user you want to autologon
 
