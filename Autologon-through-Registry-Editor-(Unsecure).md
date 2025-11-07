@@ -1,6 +1,6 @@
 # Registry Editor (Autologon & Unsecure)
 
-* Open Registry Editor from Windows taskbar 
+Open **Registry Editor** from Windows taskbar 
 * Navigate to **HKEY_LOCAL_MACHINE** -> **SOFTWARE** -> **Microsoft** -> **Windows NT** -> **CurrentVersion** -> **Winlogon**
 
 Click new on the empty space and add a String Value labeled: **The DefaultPassword** 
