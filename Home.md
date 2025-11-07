@@ -1,1 +1,1 @@
- Ethan's Journal wiki!
+** Ethan's Tech Journal wiki!**
