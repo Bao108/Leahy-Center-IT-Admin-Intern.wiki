@@ -1,4 +1,4 @@
-## Changing your password in Rocky Linux without logging (The Grub menu will be different depending on the Linux distro being used)
+## Changing your password in Rocky Linux without logging
 
 In this Scenario Ideally you'll be stuck in your login screen on your linux machine because you've forgotten your passwd
 
@@ -18,4 +18,12 @@ Step 5: Next to the "**/swap**" add **rd.break enforcing=0**
 
 _**Note: The rd.break enforcing=0 command's purpose is to interrupt the booting process to bring you into emergency mode.**_
 
+Step 6: Press Ctrl+x to exit back into the boot menu and wait until entering emergency mode
 
+Step 7: Give **root** password for maintenance
+
+Step 8: Type this in the emergency mode terminal **mount -o remount,rw /sysroot**
+
+_**Note: The purpose of mounting and remounting is to override the ro (read only) with rw (read and write) this permission changes give you the ability to write changes in this case to the /sysroot file system (rw).**_
+
+Step 9: 
