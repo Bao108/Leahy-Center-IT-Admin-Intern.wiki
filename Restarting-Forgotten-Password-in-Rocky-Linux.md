@@ -1,4 +1,4 @@
-## Changing your password in Rocky Linux without logging
+## Changing your password in Rocky Linux without logging in
 
 In this Scenario Ideally you'll be stuck in your login screen on your linux machine because you've forgotten your passwd
 
@@ -26,4 +26,4 @@ Step 8: Type this in the emergency mode terminal **mount -o remount,rw /sysroot*
 
 _**Note: The purpose of mounting and remounting is to override the ro (read only) with rw (read and write) this permission changes give you the ability to write changes in this case to the /sysroot file system (rw).**_
 
-Step 9: 
+Step 9: incomplete....
