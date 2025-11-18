@@ -7,6 +7,6 @@ Step 1: Shift + F10
 
 Step 2: start ms-cxh:localonly
 
-Step 3: Make a user account
+Step 3: Make a user account + password
 
 Step 4: Done!
